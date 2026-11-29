@@ -20,5 +20,5 @@ await setValue('Name', 'Jane Doe')
 ### Read value
 To read a specific value:
 ```javascript
-let currentName = await readStorage('Name')
+let currentAge = await readStorage('Age')
 ```
